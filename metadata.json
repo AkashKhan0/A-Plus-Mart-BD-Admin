@@ -1,0 +1,6 @@
+{
+  "name": "A Plus Mart BD — Admin & PHP/MySQL API Studio",
+  "description": "Product upload admin panel and Hostinger-ready PHP & MySQL REST API generator for A Plus Mart BD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
